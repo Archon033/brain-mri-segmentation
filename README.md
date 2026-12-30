@@ -1,4 +1,4 @@
-# TumorLens
+# Brain MRI Segmentation
 
 > Brain MRI tumour detection and segmentation: YOLO12-seg instance segmentation + Flask REST backend + PyQt5 desktop client, with direct DICOM reading, lesion risk grading and result export.
 
