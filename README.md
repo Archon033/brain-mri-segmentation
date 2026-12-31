@@ -52,7 +52,7 @@ Grading is based on mask pixel area, with per-class thresholds defined in `TUMOR
 ```text
 backend/App.py     Flask service: inference endpoint, DICOM handling, mask cache
 frontend/App.py    PyQt5 client: image loading, parameter tuning, result rendering
-model.pt           trained YOLO12-seg weights (three classes)
+model.pt           local inference weights (not tracked; provide separately)
 docs/design/       design diagrams (architecture, sequence, use cases)
 ```
 
@@ -64,7 +64,7 @@ python backend/App.py     # start the Flask inference service
 python frontend/App.py    # start the PyQt5 client
 ```
 
-The trained weights `model.pt` ship with the repository, so inference works right after cloning.
+This repository does not include pretrained weights. Supply your own compatible, trusted `model.pt` at the repository root before inference. Git ignores weight files. This prototype is for research and education only; it is not a clinical medical device and must not be used for diagnosis or treatment decisions.
 
 ## Dataset
 

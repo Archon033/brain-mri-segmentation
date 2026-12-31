@@ -28,3 +28,13 @@ desktop.ini
 # DSH 本机产物（记忆库、代码索引缓存，删了会重建，不应进仓库）
 .dsh-meow/
 .dsh-code-index/
+
+# Local weights, submissions, and sensitive imaging/export formats
+*.pt
+*.pth
+竞赛目录/
+*.zip
+*.pdf
+*.dcm
+*.nii
+*.nii.gz

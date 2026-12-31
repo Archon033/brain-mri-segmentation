@@ -51,7 +51,7 @@
 ```text
 backend/App.py     Flask 服务：推理接口、DICOM 处理、mask 缓存
 frontend/App.py    PyQt5 客户端：影像加载、参数调节、结果渲染
-model.pt           YOLO12-seg 训练权重（三类肿瘤）
+model.pt           本地推理权重（不纳入版本控制，需自备）
 docs/design/       系统设计图（架构、时序、用例）
 ```
 
@@ -63,7 +63,7 @@ python backend/App.py     # 启动 Flask 推理服务
 python frontend/App.py    # 启动 PyQt5 客户端
 ```
 
-训练权重 `model.pt` 已随仓库提供，克隆后即可推理。
+仓库不含预训练权重。推理前请自备兼容、来源可信的 `model.pt`，并将其放在仓库根目录；Git 会忽略权重文件。本项目仅用于研究与教学，不是临床医疗器械，不得用于诊断或治疗决策。
 
 ## 数据集
 
